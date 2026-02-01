@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:android="http://schemas.android.com/apk/res/android">
+    <buildGradleAdditions>
+        <insert>
+        dependencies {
+            implementation 'com.android.billingclient:billing:7.1.1'
+        }
+        </insert>
+    </buildGradleAdditions>
+</root>
